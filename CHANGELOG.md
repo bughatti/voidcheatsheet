@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.5.1] — 2026-11-14
+
+- **WoW Forever: The Drowned City has sheets now**, for every boss: Zul'Alai, Var'Taka, Captain Dreadrise, Deathless Marrow, Min'loth the Serpent, the hidden Primeval Elemental, and the rares Gill and Umbra, plus trash notes and where the quest tablets are. Checked in real runs and against current guides. The sheet opens when you enter, and at the pull of Deathless Marrow and Min'loth (the game calls the Marrow fight "Deathless Guardians").
+
 ## [2.5.0] — 2026-11-13
 
 - **WoW Forever: every dungeon sheet re-checked against the newest Forever guides** (the old ones were written on the level-30 beta).

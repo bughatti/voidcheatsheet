@@ -1088,6 +1088,110 @@ D.dungeons[#D.dungeons + 1] = {
 }
 
 ----------------------------------------------------------------------
+-- THE DROWNED CITY (35-40, off Stranglethorn Vale) - new in WoW Forever
+-- Added 2026-11-14 (the user: "add min'loth and all others"). Every claim below is in at least
+-- two guides that agree: outputlag.com (updated 11-13, verified 1.60.1), warcrafttavern.com
+-- (Luxrah, hotfixes through 11-13) and mmonster.co (updated 11-10); and checked against the
+-- user's own runs (VoidDev, 11-14): the spells each boss hit the group with on the damage meter,
+-- the adds, the areas, encounter ids 3478 (Deathless Marrow, "Deathless Guardians") and 3479
+-- (Min'loth). Single-source details (Braxton, Zin'aka, Min'loth's Horrifying Presence, freeing
+-- bubbled players before Dreadrise dies, Marrow's wave timing) are left out.
+-- research_notes/drowned-city-bosses.md.
+----------------------------------------------------------------------
+D.dungeons[#D.dungeons + 1] = {
+    name = "The Drowned City",
+    trashNotes = "Chasm Crawlers and Makrura Snappers stack Sunder Armor and Muscle Tear on the tank: one pack at a time. Risen Sentries charge and knock back: fight with your back to a wall. Profane Necromancers raise Drowned Spirits: kill or interrupt them first. Brinescale Sorceresses cast Frostbolt and Fear: interrupt the Fear (Tremor Totem helps). Quest tablets of I'lalai: past Zul'Alai, by Var'Taka, by Captain Dreadrise and by Min'loth (the fourth counted in our run, in the Abyssal Dais). The Glowing Pearls after Var'Taka and Dreadrise open the way on.",
+    bosses = {
+        { name = "Zul'Alai", order = 1, contentType = "dungeon", bossType = "Melee, enrages at 30%",
+          tldr = "Undead troll at the top of the hill past the entrance. Monstrous Slam stuns everyone near him, so melee step out of the cast. At 30% he swings faster and heals: save cooldowns and burn him.",
+          abilities = {
+              { name = "Monstrous Slam", desc = "Cast: stuns and damages everyone near him. Step out of melee range when you see it." },
+              { name = "Rotted Strike", desc = "Slows the tank's movement and attacks. Dispel it." },
+              { name = "Undying Oath", desc = "At 30% health: faster attacks and self-healing." },
+          },
+          tank = "Hold him still so melee can step out of each Slam.",
+          healer = "Dispel Rotted Strike. Heavier tank damage below 30%.",
+          dps = "Ranged stay out of the Slam. Cooldowns for the last 30%.",
+          positioning = "Melee ready to step out of the Slam.",
+          wipes = "A Slam stunning the whole group during the 30% phase." },
+        { name = "Var'Taka", order = 2, contentType = "dungeon", bossType = "Naga with 2 healers",
+          tldr = "Two Brinescale Priestesses heal him and throw Frostbolts: crowd-control or kill them first. He cleaves in front, so only the tank stands there. Harpoon pulls a random player to him: walk straight back out.",
+          abilities = {
+              { name = "Cleave", desc = "Frontal hit: only the tank in front." },
+              { name = "Harpoon", desc = "Pulls a random player to him. Get out of the cleave." },
+              { name = "Brinescale Priestess", desc = "2 adds: heal him and cast Frostbolt. Interrupt, crowd-control or kill first." },
+          },
+          tank = "Face him away from the group.",
+          healer = "Frostbolts on the group while the priestesses live.",
+          dps = "Priestesses first (interrupt the heals), then him.",
+          positioning = "Boss faced away; harpooned players walk back out.",
+          wipes = "Priestesses left alive healing him." },
+        { name = "Captain Dreadrise", order = 3, contentType = "dungeon", bossType = "Caster, traps a player",
+          tldr = "Pirate captain on the north side of the central pool. Clear his pirates first. Embrine traps a random player in a drowning water bubble: everyone breaks it. Interrupt every Waterbolt Volley.",
+          abilities = {
+              { name = "Embrine", desc = "Traps a random player in a water bubble that stuns and drowns them. Kill the bubble." },
+              { name = "Waterbolt Volley", desc = "Hits the whole group. Interrupt it every time." },
+          },
+          tank = "Pull him away from any pirates still up.",
+          healer = "The bubbled player takes drowning damage.",
+          dps = "Switch to the bubble at once, then back to him. Interrupts on Waterbolt Volley.",
+          positioning = "Clear the pirates around him first.",
+          wipes = "A missed Waterbolt Volley while someone is drowning in a bubble." },
+        { name = "Deathless Marrow", order = 4, contentType = "dungeon", bossType = "Caster with add waves",
+          encounterID = 3478, altNames = { "Deathless Guardians" },   -- the game's encounter name
+          tldr = "Bloodbolt hits the whole group for the entire fight. Adds come in waves, and every add that dies makes the boss take 20% more damage. Kill the first adds on top of him to stack that, then burn him while the tank holds the rest. Loot the Ancient Gurubashi Idol right away.",
+          abilities = {
+              { name = "Bloodbolt", desc = "Hits the whole group again and again: the main damage of the fight." },
+              { name = "Adds die = +20% damage", desc = "Each add killed makes the boss take 20% more damage, and it stacks." },
+              { name = "Deathless Guardian", desc = "Add: Shield Slam (stun)." },
+              { name = "Deathless Sorcerer", desc = "Add: Fireball." },
+              { name = "Deathless Watcher", desc = "Add: Charge." },
+          },
+          tank = "Grab each wave and hold the adds on top of the boss so the cleave kills them there. Once the boss is burning, keep the later adds off the group.",
+          healer = "Bloodbolt never stops: pace your mana, use cheaper heals, take a mana potion early. Eat and drink before the pull, it's a long fight.",
+          dps = "Cleave the first 3 to 6 adds down on the boss to stack his damage taken, then everything on the boss. Killing only adds runs the healer dry; ignoring them all leaves the boss too tough.",
+          positioning = "Adds on top of the boss.",
+          wipes = "The healer running out of mana in a fight that goes on too long without the stacks." },
+        { name = "Gill", order = 5, contentType = "dungeon", bossType = "Rare elite",
+          tldr = "Rare near the way to the Primeval Elemental. Throws dynamite at the tank that splashes: everyone else spreads out.",
+          abilities = { { name = "Throw Dynamite", desc = "On the tank, splashes nearby players." } },
+          tank = "Stand apart from the group.", healer = "Splash damage if people stack.",
+          dps = "Spread out.", positioning = "Spread.", wipes = "The group stacked on the tank." },
+        { name = "Min'loth the Serpent", order = 6, contentType = "dungeon", bossType = "Final boss, two phases",
+          encounterID = 3479,
+          tldr = "Final boss at the back, two health bars. Troll phase: Drench on the tank and Deluge on everyone, burn it. At 0% he turns into a serpent with full health: Poison Bolt Volley poisons the whole group and he Fears. Cleanse poison, keep Tremor Totem or Fear Ward up.",
+          abilities = {
+              { name = "Drench", desc = "Troll phase: heavy hit on the tank." },
+              { name = "Deluge", desc = "Troll phase: damage on the whole group." },
+              { name = "Serpent form", desc = "At 0% health he becomes a serpent with full health." },
+              { name = "Poison Bolt Volley", desc = "Serpent phase: poisons the whole group. Cleanse, or heal through it." },
+              { name = "Fear", desc = "Serpent phase. Tremor Totem / Fear Ward." },
+          },
+          tank = "Troll phase: Drench hurts. Serpent phase: get him back fast after Fears.",
+          healer = "Cleanse the poison; group healing for Deluge and the volleys. Save mana: the second health bar is a whole new fight.",
+          dps = "Burn both phases. Your cooldowns for the serpent.",
+          positioning = "Tremor Totem where it covers everyone.",
+          wipes = "Poison left on the group in the serpent phase." },
+        { name = "Primeval Elemental", order = 7, contentType = "dungeon", bossType = "Hidden underwater boss",
+          tldr = "Hidden boss in a flooded round chamber under Ataal'Byzal: kill every Undying Offering there and he appears. Interrupt Freeze Water and his Waterbolt. You're underwater the whole time: watch your breath (water breathing helps).",
+          abilities = {
+              { name = "Freeze Water", desc = "Slows and damages. Interrupt it." },
+              { name = "Waterbolt", desc = "On the tank. Interruptible." },
+          },
+          tank = "Hold him where the group can reach air.",
+          healer = "Tank damage from Waterbolt.",
+          dps = "Interrupts on Freeze Water and Waterbolt.",
+          positioning = "Underwater: mind your breath.",
+          wipes = "Drowning, or letting Freeze Water finish." },
+        { name = "Umbra", order = 8, contentType = "dungeon", bossType = "Rare elite murloc with adds",
+          tldr = "Rare murloc with five Saltscale Murlocs whose bleeds stack. Tank them together and kill them with area damage.",
+          abilities = { { name = "Bleed", desc = "The Saltscale Murlocs' bleeds stack on whoever they hit." } },
+          tank = "Pick up all five adds.", healer = "Stacking bleeds.",
+          dps = "Area damage on the adds.", positioning = "Adds stacked together.", wipes = "Loose adds stacking bleeds on the healer." },
+    },
+}
+
+----------------------------------------------------------------------
 -- ZUL'FARRAK (43-50, Tanaris) - not in the cap-30 beta
 -- Classic data, not yet confirmed on Forever (audit 2026-11-13: no
 -- post-launch source shows a reworked boss). Rares Zerillis/Dustwraith
@@ -1700,6 +1804,9 @@ for i = FIRST_FOREVER_INDEX, #D.dungeons do
         for _, alt in ipairs(boss.altNames or {}) do
             RegisterBossName(boss, alt)
         end
+        -- the encounter id the game sends at the pull (measured in our own runs), so the sheet
+        -- pops up even where the encounter name differs from the boss (Deathless Guardians)
+        if boss.encounterID then D.byEncounterID[boss.encounterID] = boss end
         list[#list + 1] = boss
     end
     D.byInstanceBoss[dungeon.name] = list

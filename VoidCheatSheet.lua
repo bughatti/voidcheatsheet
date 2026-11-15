@@ -1438,7 +1438,10 @@ local function OnEncounterEnd(encounterID, encounterName, difficultyID, groupSiz
 
     -- success is documented as a number (0/1); accept both for safety.
     local killed = success == 1 or success == true
-    if killed and encounterID and D.byEncounterID and D.byEncounterID[encounterID] then
+    local b = encounterID and D.byEncounterID and D.byEncounterID[encounterID]
+    -- weekly kills are for raids: a dungeon boss (WoW Forever entries now carry encounter ids,
+    -- 2026-11-14) resets every run and must not show as "killed this week"
+    if killed and b and b.contentType ~= "dungeon" then
         MarkBossKilled(encounterID)
     end
 
