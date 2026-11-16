@@ -1,3 +1,4 @@
+if VoidCheatSheet_ForeverRetired then return end   -- WoW Forever: retired, see ForeverMoved.lua
 ----------------------------------------------------------------------
 -- VenomfallSermon — memory-game pad for Azta'rec's "Sermon of Ula'tek"
 -- (Venomfall Deeps nemesis).

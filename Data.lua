@@ -1,3 +1,4 @@
+if VoidCheatSheet_ForeverRetired then return end   -- WoW Forever: retired, see ForeverMoved.lua
 ----------------------------------------------------------------------
 -- VoidCheatSheet -- Boss Data
 -- Raid cheat sheets for Midnight Season 1

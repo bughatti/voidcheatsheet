@@ -1,3 +1,4 @@
+if VoidCheatSheet_ForeverRetired then return end   -- WoW Forever: retired, see ForeverMoved.lua
 -- VoidSpy hook: enable with /vspy enable VoidCheatSheet  (no-op if VoidSpy missing/disabled)
 -- Borders are one screen pixel (tools/cmd/pixelfix, 2026-11-09). WoW snaps each border
 -- piece to the pixel grid, and a thin line on a fractional position can snap to 0 px: a side

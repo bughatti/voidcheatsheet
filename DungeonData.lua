@@ -1,3 +1,4 @@
+if VoidCheatSheet_ForeverRetired then return end   -- WoW Forever: retired, see ForeverMoved.lua
 ----------------------------------------------------------------------
 -- VoidCheatSheet — M+ Dungeon Data
 -- Midnight Season 1 (Patch 12.0) — 8 dungeons

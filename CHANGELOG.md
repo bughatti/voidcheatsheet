@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.6.0] — 2026-11-15
+
+- **VoidCheatSheet is for retail (Midnight) now.** WoW Forever's dungeon sheets and the pull pop-up moved to **VoidDungeon - Dungeon Guide**, together with its maps, loot and quests. On WoW Forever, VoidCheatSheet now does nothing and says once where the sheets went; you can remove it there. Nothing changes on retail.
+
 ## [2.5.1] — 2026-11-14
 
 - **WoW Forever: The Drowned City has sheets now**, for every boss: Zul'Alai, Var'Taka, Captain Dreadrise, Deathless Marrow, Min'loth the Serpent, the hidden Primeval Elemental, and the rares Gill and Umbra, plus trash notes and where the quest tablets are. Checked in real runs and against current guides. The sheet opens when you enter, and at the pull of Deathless Marrow and Min'loth (the game calls the Marrow fight "Deathless Guardians").

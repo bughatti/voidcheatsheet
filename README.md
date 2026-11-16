@@ -1,8 +1,8 @@
 # VoidCheatSheet - Boss Guide & Raid Tactics
 
-**Works on:** WoW Midnight · WoW Forever (leveling dungeons)
+**Works on:** WoW Midnight (retail)
 
-**In-game boss cheat sheets that pop up on pull: every Midnight raid, the Mythic+ pool and delves, plus WoW Forever's leveling dungeons.**
+**In-game boss cheat sheets that pop up on pull: every Midnight raid, the Mythic+ pool and delves.**
 
 A hand-curated, role-aware boss strategy panel: mechanics, phase breakdowns, dangerous trash, and Tank/Healer/DPS tips with your role highlighted. No theorycrafting required — pull the boss and read.
 
@@ -14,7 +14,6 @@ A hand-curated, role-aware boss strategy panel: mechanics, phase breakdowns, dan
 - **17 raid bosses** across 4 raids — **The Venomous Abyss** (Season 2), plus Voidspire, Dreamrift, and March on Quel'Danas
 - **57 dungeon bosses** across 16 dungeons — the full **Season 2 Mythic+ pool** (Altar of Fangs, Murder Row, Den of Nalorakk, The Blinding Vale, Voidscar Arena, Kings' Rest, Ruby Life Pools, Temple of Sethraliss) plus the Season 1 pool
 - **22 delve bosses** across 14 delves — including Season 2's **Venomfall Deeps** Nemesis (Azta'rec), **The Ring of Glory**, **Gnarldor Isle**, and the "Children of Ula'tek" story bosses
-- **WoW Forever** — leveling-dungeon sheets for the classic dungeons (Ragefire Chasm through Stratholme) plus Forever's new ones (Hall of Thanes, Ruins of Lordaeron, Excavation Site: Wetlands, City of Dalaran), checked against the newest WoW Forever guides in November 2026. A tip only one guide gives says "one source, unconfirmed", and the level 50-60 dungeons say they're Classic data until they're confirmed on Forever. The sheet opens when you zone in
 - **Kept current with hotfixes** — strategies re-checked against live guides and Blizzard's hotfix notes
 
 ### Every boss page
@@ -62,7 +61,7 @@ The Nemesis's **Sermon of Ula'tek** shows you a safe quadrant each wave, then re
 
 ## Getting Started
 
-1. Install with the CurseForge app, or copy the `VoidCheatSheet` folder into `World of Warcraft/_retail_/Interface/AddOns/` (WoW Forever: `_forever_/Interface/AddOns/`).
+1. Install with the CurseForge app, or copy the `VoidCheatSheet` folder into `World of Warcraft/_retail_/Interface/AddOns/`.
 2. Restart WoW or `/reload`.
 3. Pull a boss — or type `/cs` to browse everything.
 
@@ -98,7 +97,7 @@ Anything only one guide documents so far is flagged on its page.
 ## Compatibility
 
 - **WoW Midnight** 12.1.5 (Season 2): raids, Mythic+ and delves
-- **WoW Forever**: leveling dungeons
+- Retail only. Playing **WoW Forever**? Its dungeon sheets moved to **VoidDungeon - Dungeon Guide**, together with the maps, loot and quests.
 - Standalone — nothing else to install
 - Works alongside DBM, BigWigs, and any UI replacement
 

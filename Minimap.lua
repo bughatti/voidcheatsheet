@@ -1,3 +1,4 @@
+if VoidCheatSheet_ForeverRetired then return end   -- WoW Forever: retired, see ForeverMoved.lua
 ----------------------------------------------------------------------
 -- VoidCheatSheet Minimap — standardized minimap button.
 -- Global name VoidCheatSheetMinimapBtn so VoidHubBundle discovers it.
