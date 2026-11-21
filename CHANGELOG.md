@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.6.1] — 2026-11-21
+
+- **Fixed on WoW Forever: per-character settings.** The game stopped telling addons your realm's name, so your character's own settings were no longer loaded or saved. They are again, from where they were saved before.
+
 ## [2.6.0] — 2026-11-15
 
 - **VoidCheatSheet is for retail (Midnight) now.** WoW Forever's dungeon sheets and the pull pop-up moved to **VoidDungeon - Dungeon Guide**, together with its maps, loot and quests. On WoW Forever, VoidCheatSheet now does nothing and says once where the sheets went; you can remove it there. Nothing changes on retail.
