@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.6.2] — 2026-12-30
+
+- **Resize any Void box: hold Ctrl + Alt and roll the mouse wheel over it.** It keeps its size and its spot after a reload; the plain wheel stays the camera's.
+- Thin borders and rounded edges no longer get cut off or vanish at some screen sizes, and every Void window has the same rounded Void look.
+- Void hub window: cleaner Dungeons and Quest Book pages, boss chips never overlap, closed raids are left out of For you now.
+- Void minimap button: each addon is listed once, named by what's inside it, and the list of Void addons says which addon each merged one lives in now.
+
 ## [2.6.1] — 2026-11-21
 
 - **Fixed on WoW Forever: per-character settings.** The game stopped telling addons your realm's name, so your character's own settings were no longer loaded or saved. They are again, from where they were saved before.

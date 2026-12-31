@@ -97,7 +97,7 @@ Anything only one guide documents so far is flagged on its page.
 ## Compatibility
 
 - **WoW Midnight** 12.1.5 (Season 2): raids, Mythic+ and delves
-- Retail only. Playing **WoW Forever**? Its dungeon sheets moved to **VoidDungeon - Dungeon Guide**, together with the maps, loot and quests.
+- Retail only. Playing **WoW Forever**? Its dungeon sheets moved to **VoidMap**'s dungeon guide, together with the maps, loot and quests.
 - Standalone — nothing else to install
 - Works alongside DBM, BigWigs, and any UI replacement
 

@@ -273,6 +273,13 @@ local function Create()
     pad:RegisterForDrag("LeftButton")
     pad:SetScript("OnDragStart", StartDrag)
     pad:SetScript("OnDragStop", StopDrag)
+    -- Ctrl + Alt + mouse wheel resizes it (12-27)
+    if ns.MoveSize then
+        ns.MoveSize(pad, { db = function() return VoidCheatSheetDB end, key = "sermon", onSized = function(self)
+            local point, _, relPoint, x, y = self:GetPoint(1)
+            VoidCheatSheetDB.sermonPos = { point = point, relPoint = relPoint, x = x, y = y }
+        end })
+    end
     pad:SetBackdrop({ bgFile = "Interface\\Buttons\\WHITE8X8", edgeFile = "Interface\\Buttons\\WHITE8X8", edgeSize = VoidPX() })
     pad:SetBackdropColor(0, 0, 0, 0.2)
     pad:SetBackdropBorderColor(0, 0.78, 1, 0.2)

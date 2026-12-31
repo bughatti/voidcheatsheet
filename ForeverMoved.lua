@@ -23,10 +23,10 @@ f:SetScript("OnEvent", function()
     if VoidCheatSheetDB.foreverMovedSeen then return end
     VoidCheatSheetDB.foreverMovedSeen = true
     C_Timer.After(8, function()
-        local hasDungeon = C_AddOns and C_AddOns.IsAddOnLoaded and C_AddOns.IsAddOnLoaded("VoidDungeon")
-        local msg = "|cff00c7ff[VoidCheatSheet]|r WoW Forever's dungeon sheets moved to |cffffd200VoidDungeon - Dungeon Guide|r"
+        local hasDungeon = C_AddOns and C_AddOns.IsAddOnLoaded and C_AddOns.IsAddOnLoaded("VoidMap")   -- the guide is in VoidMap since 0.4.0
+        local msg = "|cff00c7ff[VoidCheatSheet]|r WoW Forever's dungeon sheets moved to |cffffd200VoidMap's dungeon guide|r"
             .. " (with the maps, loot, quests and a boss card when a fight starts). VoidCheatSheet is for retail now and does nothing here: "
-            .. (hasDungeon and "you can remove it." or "get VoidDungeon in the CurseForge app, then you can remove VoidCheatSheet.")
+            .. (hasDungeon and "you can remove it." or "get VoidMap in the CurseForge app, then you can remove VoidCheatSheet.")
         DEFAULT_CHAT_FRAME:AddMessage(msg)
     end)
 end)

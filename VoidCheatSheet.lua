@@ -51,6 +51,7 @@ local function dbg(fmt, ...) if VoidSpy and VoidSpy.Log then VoidSpy:Log("VoidCh
 -- Auto-shows on target or encounter start, manual via /cs
 ----------------------------------------------------------------------
 
+local _, ns = ...   -- ns.MoveSize (VoidMove.lua)
 local ADDON_NAME = "VoidCheatSheet"
 local FONT = STANDARD_TEXT_FONT
 local D = VoidCheatSheetData
@@ -285,6 +286,13 @@ local function CreateCheatFrame()
         local point, _, relPoint, x, y = self:GetPoint(1)
         VoidCheatSheetDB.position = { point = point, relPoint = relPoint, x = x, y = y }
     end)
+    -- Ctrl + Alt + mouse wheel resizes it (12-27)
+    if ns.MoveSize then
+        ns.MoveSize(f, { db = function() return VoidCheatSheetDB end, key = "panel", onSized = function(self)
+            local point, _, relPoint, x, y = self:GetPoint(1)
+            VoidCheatSheetDB.position = { point = point, relPoint = relPoint, x = x, y = y }
+        end })
+    end
 
     -- Resize handle
     local resizeBtn = CreateFrame("Button", nil, f)
@@ -490,6 +498,13 @@ local function CreateTooltipFrame()
         local point, _, relPoint, x, y = self:GetPoint(1)
         VoidCheatSheetDB.tooltipPos = { point = point, relPoint = relPoint, x = x, y = y }
     end)
+    -- Ctrl + Alt + mouse wheel resizes it (12-27)
+    if ns.MoveSize then
+        ns.MoveSize(f, { db = function() return VoidCheatSheetDB end, key = "tooltip", onSized = function(self)
+            local point, _, relPoint, x, y = self:GetPoint(1)
+            VoidCheatSheetDB.tooltipPos = { point = point, relPoint = relPoint, x = x, y = y }
+        end })
+    end
 
     -- One-time migration: saved positions from before the default moved (v2) were mostly
     -- the old on-top-of-the-tracker spot -- reset once so everyone gets the new default.
