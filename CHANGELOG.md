@@ -1,5 +1,10 @@
 # Changelog
 
+## [3.0.0] — 2026-12-31
+
+- **VoidCheatSheet is now part of VoidMap** (its dungeon guide). Updating installs VoidMap; your settings move over by themselves the first time it loads, and `/cs` works as before.
+- This version is a small stub: it runs nothing and only keeps your settings until VoidMap has taken them over. Keep it until each character that used VoidCheatSheet has logged in once, then you can remove it.
+
 ## [2.6.2] — 2026-12-30
 
 - **Resize any Void box: hold Ctrl + Alt and roll the mouse wheel over it.** It keeps its size and its spot after a reload; the plain wheel stays the camera's.

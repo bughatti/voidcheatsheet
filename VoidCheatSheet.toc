@@ -1,25 +1,10 @@
 ## Interface: 120105, 16001
-## SavedVariablesPerCharacter: VoidHubCharDB, VoidCheatSheetCharDB
-## Title: VoidCheatSheet
-## Notes: Boss & dungeon cheat sheets — mechanics, tips, and role-specific notes for raids, M+ dungeons, and delves Discord: https://discord.gg/7ZHmx7zMDh
-## Author: VoidUI
-## Version: 2.6.2
+## Title: |cff00c7ffVoidCheatSheet|r |cff8c8c9e(moved into VoidMap)|r
+## Notes: The cheat sheets are part of VoidMap now (its dungeon guide). This small file only keeps your cheat sheet settings until VoidMap has taken them over.
+## Author: Vede
+## Version: 3.0.0
 ## SavedVariables: VoidCheatSheetDB
+## SavedVariablesPerCharacter: VoidCheatSheetCharDB
+## IconTexture: Interface\Icons\INV_Scroll_03
 
-# Embedded VoidLib so users do not need a separate addon download.
-VoidMove.lua
-CharSettings.lua
-Libs\VoidLib\VoidLib.lua
-Libs\VoidLib\Secrets.lua
-Libs\VoidLib\Logger.lua
-
-# WoW Forever: VoidCheatSheet is retail only from 2.6.0; this tells Forever players where the sheets went
-ForeverMoved.lua
-Data.lua
-DungeonData.lua
-DelveData.lua
-VoidCheatSheet.lua
-VenomfallSermon.lua
-Minimap.lua
-VoidHubBundle.lua
-Libs\VoidHub\VoidHub.xml
+Stub.lua
